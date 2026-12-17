@@ -1,0 +1,290 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+.dark {
+  color-scheme: dark;
+  --foreground: var(--fg);
+  --destructive: var(--danger);
+
+  --bg: #09090b;
+  --fg: #fafafa;
+  --card: #18181b;
+  --card-fg: #fafafa;
+  --muted: #27272a;
+  --muted-fg: #a1a1aa;
+  --border: #3f3f46;
+  --input: #27272a;
+  --primary: #60a5fa;
+  --primary-fg: #0f172a;
+  --primary-hover: #93c5fd;
+  --success: #34d399;
+  --success-surface: #022c22;
+  --warning: #fbbf24;
+  --warning-surface: #451a03;
+  --danger: #fb7185;
+  --danger-surface: #4c0519;
+  --ring: #60a5fa;
+
+  --course-blue-bg: #172554;
+  --course-blue-fg: #bfdbfe;
+  --course-blue-border: #1d4ed8;
+  --course-emerald-bg: #022c22;
+  --course-emerald-fg: #a7f3d0;
+  --course-emerald-border: #047857;
+  --course-violet-bg: #2e1065;
+  --course-violet-fg: #ddd6fe;
+  --course-violet-border: #6d28d9;
+  --course-amber-bg: #451a03;
+  --course-amber-fg: #fde68a;
+  --course-amber-border: #b45309;
+  --course-rose-bg: #4c0519;
+  --course-rose-fg: #fecdd3;
+  --course-rose-border: #be123c;
+  --course-conflict-bg: #450a0a;
+  --course-conflict-fg: #fecaca;
+  --course-conflict-border: #ef4444;
+}
+
+.light {
+  color-scheme: light;
+  --foreground: var(--fg);
+  --destructive: var(--danger);
+
+  --bg: #fafafa;
+  --fg: #18181b;
+  --card: #ffffff;
+  --card-fg: #18181b;
+  --muted: #f4f4f5;
+  --muted-fg: #52525b;
+  --border: #d4d4d8;
+  --input: #ffffff;
+  --primary: #2563eb;
+  --primary-fg: #ffffff;
+  --primary-hover: #1d4ed8;
+  --success: #047857;
+  --success-surface: #ecfdf5;
+  --warning: #92400e;
+  --warning-surface: #fffbeb;
+  --danger: #be123c;
+  --danger-surface: #fff1f2;
+  --ring: #2563eb;
+
+  --course-blue-bg: #eff6ff;
+  --course-blue-fg: #1e40af;
+  --course-blue-border: #93c5fd;
+  --course-emerald-bg: #ecfdf5;
+  --course-emerald-fg: #065f46;
+  --course-emerald-border: #6ee7b7;
+  --course-violet-bg: #f5f3ff;
+  --course-violet-fg: #5b21b6;
+  --course-violet-border: #c4b5fd;
+  --course-amber-bg: #fffbeb;
+  --course-amber-fg: #92400e;
+  --course-amber-border: #fcd34d;
+  --course-rose-bg: #fff1f2;
+  --course-rose-fg: #9f1239;
+  --course-rose-border: #fda4af;
+  --course-conflict-bg: #fef2f2;
+  --course-conflict-fg: #991b1b;
+  --course-conflict-border: #f87171;
+}
+
+[data-accent='blue'] {
+  --primary: #60a5fa;
+  --primary-fg: #0f172a;
+  --primary-hover: #93c5fd;
+  --ring: #60a5fa;
+}
+
+.light[data-accent='blue'] {
+  --primary: #2563eb;
+  --primary-fg: #ffffff;
+  --primary-hover: #1d4ed8;
+  --ring: #2563eb;
+}
+
+[data-accent='emerald'] {
+  --primary: #34d399;
+  --primary-fg: #022c22;
+  --primary-hover: #6ee7b7;
+  --ring: #34d399;
+}
+
+.light[data-accent='emerald'] {
+  --primary: #047857;
+  --primary-fg: #ffffff;
+  --primary-hover: #065f46;
+  --ring: #047857;
+}
+
+[data-accent='violet'] {
+  --primary: #a78bfa;
+  --primary-fg: #1e1b4b;
+  --primary-hover: #c4b5fd;
+  --ring: #a78bfa;
+}
+
+.light[data-accent='violet'] {
+  --primary: #6d28d9;
+  --primary-fg: #ffffff;
+  --primary-hover: #5b21b6;
+  --ring: #6d28d9;
+}
+
+[data-accent='amber'] {
+  --primary: #fbbf24;
+  --primary-fg: #451a03;
+  --primary-hover: #fcd34d;
+  --ring: #fbbf24;
+}
+
+.light[data-accent='amber'] {
+  --primary: #b45309;
+  --primary-fg: #ffffff;
+  --primary-hover: #92400e;
+  --ring: #b45309;
+}
+
+[data-accent='rose'] {
+  --primary: #fb7185;
+  --primary-fg: #4c0519;
+  --primary-hover: #fda4af;
+  --ring: #fb7185;
+}
+
+.light[data-accent='rose'] {
+  --primary: #be123c;
+  --primary-fg: #ffffff;
+  --primary-hover: #9f1239;
+  --ring: #be123c;
+}
+
+@theme inline {
+  --color-background: var(--bg);
+  --color-foreground: var(--fg);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-fg);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-fg);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-fg);
+  --color-primary-hover: var(--primary-hover);
+  --color-success: var(--success);
+  --color-success-surface: var(--success-surface);
+  --color-warning: var(--warning);
+  --color-warning-surface: var(--warning-surface);
+  --color-danger: var(--danger);
+  --color-danger-surface: var(--danger-surface);
+  --color-ring: var(--ring);
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  *,
+  ::before,
+  ::after {
+    border-color: var(--border);
+  }
+
+  html {
+    min-height: 100%;
+    background-color: var(--bg);
+  }
+
+  body {
+    min-height: 100dvh;
+    margin: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not([aria-disabled="true"]) {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background-color: color-mix(in srgb, var(--primary) 30%, transparent);
+    color: var(--fg);
+  }
+}
+
+@layer components {
+  .course-blue {
+    --course-bg: var(--course-blue-bg);
+    --course-fg: var(--course-blue-fg);
+    --course-border: var(--course-blue-border);
+  }
+
+  .course-emerald {
+    --course-bg: var(--course-emerald-bg);
+    --course-fg: var(--course-emerald-fg);
+    --course-border: var(--course-emerald-border);
+  }
+
+  .course-violet {
+    --course-bg: var(--course-violet-bg);
+    --course-fg: var(--course-violet-fg);
+    --course-border: var(--course-violet-border);
+  }
+
+  .course-amber {
+    --course-bg: var(--course-amber-bg);
+    --course-fg: var(--course-amber-fg);
+    --course-border: var(--course-amber-border);
+  }
+
+  .course-rose {
+    --course-bg: var(--course-rose-bg);
+    --course-fg: var(--course-rose-fg);
+    --course-border: var(--course-rose-border);
+  }
+
+  .course-conflict {
+    --course-bg: var(--course-conflict-bg);
+    --course-fg: var(--course-conflict-fg);
+    --course-border: var(--course-conflict-border);
+    border-style: dashed;
+    border-width: 2px;
+  }
+
+  :is(
+    .course-blue,
+    .course-emerald,
+    .course-violet,
+    .course-amber,
+    .course-rose,
+    .course-conflict
+  ) {
+    background-color: var(--course-bg);
+    color: var(--course-fg);
+    border-color: var(--course-border);
+  }
+
+  :is(
+    .course-blue,
+    .course-emerald,
+    .course-violet,
+    .course-amber,
+    .course-rose
+  ) {
+    border-width: 1px;
+    border-style: solid;
+  }
+}
